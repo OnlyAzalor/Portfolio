@@ -48,7 +48,7 @@ const ExampleComponent = () => {
           className="card"
           data-aos="fade-up"
           data-aos-delay="150"
-          href="/External-Links/Profile-Temp/Index.html"
+          href="https://shop-nine-iota-81.vercel.app/"
           target="_blank"
         >
           <img
