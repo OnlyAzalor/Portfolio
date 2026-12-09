@@ -22,11 +22,11 @@ const ExampleComponent = () => {
           className="card"
           data-aos="fade-up"
           data-aos-delay="150"
-          href="/External-Links/Glass-Site/index.html"
+          href="https://to-do-list-six-omega-16.vercel.app/"
           target="_blank"
         >
           <img
-            src="/External-Links/Thumbnails/Screenshot (93).png"
+            src="/External-Links/Thumbnails/Screenshot (32).png"
             alt=""
             className="Project-Thumb"
           />
