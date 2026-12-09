@@ -17,6 +17,9 @@ const ExampleComponent = () => {
       <h1 className="project-header" data-aos="fade-up">
         Projects
       </h1>
+      <h1 className="project-header" data-aos="fade-up">
+        Projects
+      </h1>
       <div className="project-row1">
         <a
           className="card"
